@@ -10,7 +10,7 @@ Full-stack software engineer with 2+ years building production web apps with Nod
 
 | Project | What it does | Stack |
 |---|---|---|
-| [police-ai-case-management](https://github.com/Mayank-SDE/police-ai-case-management) | Upload case files, get Gemini summaries and priority scores, search, export PDF | React, Node, Express, MongoDB, Python, Gemini |
+| [police-ai-case-management](https://github.com/Mayank-SDE/police-ai-case-management) | Upload case files, get Gemini summaries and priority scores, ask questions in plain English | React, Node, Express, MongoDB, Python, Gemini |
 | [mkshop-api](https://github.com/Mayank-SDE/mkshop-api) + [mkshop-web](https://github.com/Mayank-SDE/mkshop-web) | E-commerce app with OAuth, RBAC and Stripe checkout, live on Vercel | TypeScript, React, Redux Toolkit, Node, Express, MongoDB |
 | [saas-billing-admin](https://github.com/Mayank-SDE/saas-billing-admin) | Admin console for SaaS accounts, subscriptions and invoices | React, TypeScript, shadcn/ui, Prisma, PostgreSQL |
 | [insure-ease-app](https://github.com/Mayank-SDE/insure-ease-app) | Insurance policy management, CDAC final project | React, Redux, Node, Spring Boot, ASP.NET Core |
